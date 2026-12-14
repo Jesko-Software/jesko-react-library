@@ -2,6 +2,12 @@
 
 A modern, TypeScript-based React component library by Jesko. It offers reusable, responsive components like headers, nav bars, and layout utilities with full mobile support. Designed for fast development of customizable, production-ready UI applications.
 
+## Using the library
+
+See the [developer documentation](docs/README.md) for installation, a complete
+layout example, theming, responsive styles, and a props reference with examples
+for each component. The setup below is for contributors working on this repository.
+
 ## Getting Started
 
 Corepack is required to manage this repository's pnpm version. Use Node.js
