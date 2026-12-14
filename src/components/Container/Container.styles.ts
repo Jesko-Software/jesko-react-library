@@ -1,5 +1,5 @@
-import styled from 'styled-components'
-import { generateResponsiveStyles, ResponsiveProps } from '../../utils/responsive'
+import { styled } from 'styled-components'
+import { generateResponsiveStyles, ResponsiveProps } from '../../utils/responsive.js'
 
 export const ContainerWrapper = styled.div<{ responsive?: ResponsiveProps }>`
   box-sizing: border-box;

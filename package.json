@@ -1,8 +1,9 @@
 {
   "name": "jesko-react-library",
+  "version": "0.0.0",
   "packageManager": "yarn@4.5.1",
+  "type": "module",
   "main": "dist/index.js",
-  "module": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
     "dist"
@@ -35,6 +36,8 @@
   },
   "scripts": {
     "build": "tsc",
+    "prepack": "npm run build",
+    "test": "npm run build && node --test tests/package.test.js",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "storybook:clean": "rm -rf node_modules/.vite && rm -rf .storybook/.cache"

@@ -1,12 +1,12 @@
 {
   "compilerOptions": {
     "target": "ESNext",                         // Modern JS output
-    "module": "ESNext",                         // Use ES modules
+    "module": "NodeNext",                       // Native ES module output
     "declaration": true,                        // Generate `.d.ts` files
     "declarationMap": true,                     // Map for `.d.ts` files
     "outDir": "dist",                           // Output directory
     "rootDir": "src",                           // Source directory
-    "moduleResolution": "Node",                // Resolve modules like Node.js
+    "moduleResolution": "NodeNext",                // Resolve modules like Node.js
     "esModuleInterop": true,                    // Enable interop with CommonJS
     "skipLibCheck": true,                       // Skip type checks for node_modules
     "strict": true,                              // Enable strict type checking

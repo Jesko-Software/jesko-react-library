@@ -1,5 +1,5 @@
-import styled from 'styled-components'
-import { generateResponsiveStyles, ResponsiveProps } from '../../utils/responsive'
+import { styled } from 'styled-components'
+import { generateResponsiveStyles, ResponsiveProps } from '../../utils/responsive.js'
 
 export const HeaderWrapper = styled.h1<{ responsive?: ResponsiveProps }>`
   font-size: ${({ theme, as }) => theme.fontSizes[as as string || 'h1']}; // Default font size from theme

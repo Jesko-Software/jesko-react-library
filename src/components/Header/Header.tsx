@@ -1,6 +1,6 @@
 import { ReactNode, CSSProperties } from 'react'
-import { HeaderWrapper } from './Header.styles'
-import { ResponsiveProps } from '../../utils/responsive'
+import { HeaderWrapper } from './Header.styles.js'
+import { ResponsiveProps } from '../../utils/responsive.js'
 
 interface HeaderProps {
   children: ReactNode
