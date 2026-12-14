@@ -21,4 +21,8 @@ node_modules
 *storybook.log
 
 # storybook
-src/stories
+# src/stories
+storybook-static
+
+# dist folder
+dist

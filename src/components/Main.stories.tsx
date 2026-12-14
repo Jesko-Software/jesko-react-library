@@ -1,10 +1,10 @@
-import Container from './Container/Container'
-import Row from './Row/Row'
-import Column from './Column/Column'
-import Header from './Header/Header'
-import Paragraph from './Paragraph/Paragraph'
-import baseTheme from '../theme/base-theme'
-import testTheme from '../theme/test-theme'
+import Container from './Container/Container.js'
+import Row from './Row/Row.js'
+import Column from './Column/Column.js'
+import Header from './Header/Header.js'
+import Paragraph from './Paragraph/Paragraph.js'
+import baseTheme from '../theme/base-theme.js'
+import testTheme from '../theme/test-theme.js'
 import { ThemeProvider } from 'styled-components'
 
 export default {

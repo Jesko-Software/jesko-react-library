@@ -1,5 +1,5 @@
-import styled from 'styled-components'
-import { generateResponsiveStyles, ResponsiveProps } from '../../utils/responsive'
+import { styled } from 'styled-components'
+import { generateResponsiveStyles, ResponsiveProps } from '../../utils/responsive.js'
 
 export const ParagraphWrapper = styled.p<{ responsive?: ResponsiveProps }>`
   font-size: ${({ theme }) => theme.fontSizes.paragraph}; // Default font size from theme

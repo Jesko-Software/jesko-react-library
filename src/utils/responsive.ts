@@ -1,4 +1,4 @@
-import { mediaQueries } from './breakpoints'
+import { mediaQueries } from './breakpoints.js'
 
 export type ResponsiveProps = {
   small?: Partial<CSSStyleDeclaration>

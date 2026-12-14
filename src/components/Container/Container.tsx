@@ -1,6 +1,6 @@
 import { ReactNode } from 'react'
-import { ContainerWrapper } from './Container.styles'
-import { ResponsiveProps } from '../../utils/responsive'
+import { ContainerWrapper } from './Container.styles.js'
+import { ResponsiveProps } from '../../utils/responsive.js'
 
 interface ContainerProps {
   children: ReactNode

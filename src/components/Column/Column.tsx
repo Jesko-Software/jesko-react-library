@@ -1,5 +1,5 @@
 import { ReactNode } from 'react'
-import { ColumnWrapper } from './Column.styles'
+import { ColumnWrapper } from './Column.styles.js'
 
 type ColumnProps = {
   children: ReactNode

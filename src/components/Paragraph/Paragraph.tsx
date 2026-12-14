@@ -1,6 +1,6 @@
 import { ReactNode, CSSProperties } from 'react'
-import { ParagraphWrapper } from './Paragraph.styles'
-import { ResponsiveProps } from '../../utils/responsive'
+import { ParagraphWrapper } from './Paragraph.styles.js'
+import { ResponsiveProps } from '../../utils/responsive.js'
 
 interface ParagraphProps {
   children: ReactNode
